@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>33173 Deep Forest Rd · Furnished Mountain Home for Lease · Evergreen, CO</title>
+<meta name="description" content="A custom, fully furnished three-level mountain home on 10 wooded acres in Evergreen's Soda Creek. Two-story window wall, moss-rock fireplace, cedar hot tub, 35 minutes to Denver. Available for a 12-month lease.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#2d3a30; --forest-deep:#222c25; --cedar:#b07f4e; --cedar-soft:#c79a64;
+    --bone:#f7f2e8; --bone-2:#efe7d6; --ink:#26241f; --ink-soft:#5b554a;
+    --line:rgba(38,36,31,.14); --gold:#a9803f;
+    --shadow:0 18px 50px -22px rgba(34,44,37,.45);
+    --serif:'Cormorant Garamond',Georgia,serif; --sans:'Inter',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--ink);background:var(--bone);line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+  .overline{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;font-weight:600;color:var(--cedar)}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:.005em}
+  .ph{color:var(--cedar);font-weight:600;font-style:normal}
+
+  /* NAV */
+  nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
+      padding:18px 28px;transition:.4s;background:transparent}
+  nav.solid{background:rgba(34,44,37,.96);backdrop-filter:blur(8px);padding:12px 28px;box-shadow:0 6px 24px -12px rgba(0,0,0,.5)}
+  nav .brand{font-family:var(--serif);font-size:1.25rem;color:#fff;letter-spacing:.02em}
+  nav .brand small{display:block;font-family:var(--sans);font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cedar-soft);font-weight:600;margin-top:2px}
+  nav ul{display:flex;gap:30px;list-style:none;align-items:center}
+  nav ul a{color:rgba(255,255,255,.82);font-size:.82rem;letter-spacing:.04em;font-weight:500;transition:.25s}
+  nav ul a:hover{color:#fff}
+  nav .navcta{border:1px solid rgba(255,255,255,.5);padding:9px 18px;border-radius:2px;color:#fff;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;transition:.3s}
+  nav .navcta:hover{background:var(--cedar);border-color:var(--cedar)}
+  .menu-btn{display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer}
+
+  /* HERO */
+  .hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;background:url('images/10_great-room-window-wall.jpg') center/cover no-repeat;transform:scale(1.04)}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(34,44,37,.55) 0%,rgba(34,44,37,.05) 30%,rgba(34,44,37,.15) 55%,rgba(34,44,37,.88) 100%)}
+  .hero-inner{position:relative;z-index:2;width:100%;padding-bottom:54px}
+  .hero .overline{color:var(--cedar-soft)}
+  .hero h1{font-size:clamp(2.8rem,6vw,5.2rem);margin:14px 0 6px;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+  .hero .addr{font-size:1.05rem;font-weight:300;letter-spacing:.03em;color:rgba(255,255,255,.9)}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:0;margin-top:30px;border-top:1px solid rgba(255,255,255,.25);border-bottom:1px solid rgba(255,255,255,.25)}
+  .hero-stats .s{padding:18px 30px 18px 0;margin-right:30px;border-right:1px solid rgba(255,255,255,.2)}
+  .hero-stats .s:last-child{border-right:none}
+  .hero-stats .n{font-family:var(--serif);font-size:1.9rem;line-height:1}
+  .hero-stats .l{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-top:6px}
+  .hero-foot{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:28px}
+  .btn{display:inline-block;background:var(--cedar);color:#fff;padding:15px 32px;border-radius:2px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.3s;border:1px solid var(--cedar)}
+  .btn:hover{background:transparent;border-color:#fff}
+  .btn.ghost{background:transparent;border-color:rgba(255,255,255,.55)}
+  .btn.ghost:hover{background:#fff;color:var(--forest);border-color:#fff}
+  .hero-rate{font-family:var(--serif);font-size:1.5rem}
+  .hero-rate b{font-weight:600}
+  .hero-rate span{font-family:var(--sans);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7);display:block;font-weight:500}
+  .scrolldown{position:absolute;top:42%;right:34px;z-index:2;writing-mode:vertical-rl;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+
+  /* SECTION SHELL */
+  section{padding:96px 0}
+  .sec-head{max-width:760px;margin-bottom:54px}
+  .sec-head h2{font-size:clamp(2rem,4vw,3.1rem);margin:14px 0 16px}
+  .sec-head p{color:var(--ink-soft);font-size:1.05rem}
+  .reveal{opacity:0;transform:translateY(26px);transition:.9s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  /* OVERVIEW */
+  .overview{background:var(--bone)}
+  .overview-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+  .overview-grid .lead{font-family:var(--serif);font-size:1.7rem;line-height:1.35;color:var(--forest);margin-bottom:22px}
+  .overview-grid p{color:var(--ink-soft);margin-bottom:16px}
+  .overview-img{position:relative}
+  .overview-img img{width:100%;height:520px;object-fit:cover;border-radius:3px;box-shadow:var(--shadow)}
+  .overview-img .tag{position:absolute;left:-22px;bottom:34px;background:var(--forest);color:var(--bone);padding:16px 22px;border-radius:2px;max-width:200px}
+  .overview-img .tag b{font-family:var(--serif);font-size:1.4rem;display:block}
+  .overview-img .tag small{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cedar-soft)}
+
+  /* HIGHLIGHTS */
+  .highlights{background:var(--forest);color:var(--bone)}
+  .highlights .overline{color:var(--cedar-soft)}
+  .highlights h2{color:#fff}
+  .hl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12);margin-top:10px}
+  .hl{background:var(--forest);padding:34px 26px;transition:.35s}
+  .hl:hover{background:var(--forest-deep)}
+  .hl .ic{font-family:var(--serif);font-size:2rem;color:var(--cedar-soft);line-height:1}
+  .hl h3{font-size:1.3rem;color:#fff;margin:16px 0 8px}
+  .hl p{font-size:.86rem;color:rgba(247,242,232,.7)}
+
+  /* VIDEO */
+  .video-sec{background:var(--bone-2)}
+  .video-frame{position:relative;border-radius:4px;overflow:hidden;box-shadow:var(--shadow);background:#11140f}
+  .video-frame video{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+  .video-note{text-align:center;color:var(--ink-soft);font-size:.85rem;margin-top:18px}
+
+  /* GALLERY */
+  .gallery{background:var(--bone)}
+  .g-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .g-grid figure{margin:0;position:relative;overflow:hidden;border-radius:3px;cursor:pointer;background:#e8e0d2}
+  .g-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:.6s ease;filter:saturate(1.02)}
+  .g-grid figure:hover img{transform:scale(1.06)}
+  .g-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;color:#fff;font-size:.8rem;letter-spacing:.02em;
+       background:linear-gradient(0deg,rgba(0,0,0,.7),transparent);opacity:0;transform:translateY(8px);transition:.35s}
+  .g-grid figure:hover figcaption{opacity:1;transform:none}
+  .g-more{text-align:center;margin-top:30px}
+
+  /* LIGHTBOX */
+  .lb{position:fixed;inset:0;z-index:120;background:rgba(20,24,18,.95);display:none;align-items:center;justify-content:center}
+  .lb.open{display:flex}
+  .lb img{max-width:90vw;max-height:84vh;border-radius:3px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+  .lb .cap{position:absolute;bottom:30px;left:0;right:0;text-align:center;color:rgba(255,255,255,.85);font-size:.9rem;letter-spacing:.04em}
+  .lb button{position:absolute;background:none;border:none;color:#fff;font-size:2.4rem;cursor:pointer;padding:20px;opacity:.7;transition:.2s}
+  .lb button:hover{opacity:1}
+  .lb .prev{left:2%}.lb .next{right:2%}.lb .close{top:1%;right:2%;font-size:2rem}
+
+  /* THE HOME (levels) */
+  .levels{background:var(--bone-2)}
+  .level{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;padding:38px 0;border-top:1px solid var(--line)}
+  .level:nth-child(even) .level-txt{order:2}
+  .level img{width:100%;height:380px;object-fit:cover;border-radius:3px;box-shadow:var(--shadow)}
+  .level-txt .overline{color:var(--cedar)}
+  .level-txt h3{font-size:1.9rem;margin:10px 0 14px;color:var(--forest)}
+  .level-txt p{color:var(--ink-soft)}
+  .level-txt ul{list-style:none;margin-top:16px}
+  .level-txt li{padding:7px 0 7px 24px;position:relative;color:var(--ink);font-size:.95rem;border-bottom:1px solid var(--line)}
+  .level-txt li::before{content:"";position:absolute;left:0;top:15px;width:8px;height:8px;background:var(--cedar);border-radius:50%}
+
+  /* SETTING + MAP */
+  .setting{background:var(--forest-deep);color:var(--bone)}
+  .setting .overline{color:var(--cedar-soft)} .setting h2{color:#fff}
+  .setting-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+  .setting p{color:rgba(247,242,232,.82);margin-bottom:16px}
+  .fact-row{display:flex;gap:30px;flex-wrap:wrap;margin-top:26px}
+  .fact-row .f b{font-family:var(--serif);font-size:1.8rem;color:var(--cedar-soft);display:block;line-height:1}
+  .fact-row .f small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+  .map{border-radius:4px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.15);min-height:380px}
+  .map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.2) contrast(1.05)}
+
+  /* DETAILS TABLE */
+  .details{background:var(--bone)}
+  .spec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 60px}
+  .spec{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--line)}
+  .spec .k{color:var(--ink-soft);font-size:.92rem}
+  .spec .v{font-weight:600;text-align:right;font-size:.95rem}
+
+  /* INQUIRE */
+  .inquire{background:var(--cedar);color:#fff;position:relative}
+  .inq-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .inquire .overline{color:rgba(255,255,255,.8)}
+  .inquire h2{color:#fff;font-size:clamp(2rem,4vw,3rem)}
+  .inquire .lead{font-size:1.1rem;color:rgba(255,255,255,.92);margin:16px 0 26px}
+  .contact-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:4px;padding:26px}
+  .contact-card .row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.2);font-size:.95rem}
+  .contact-card .row:last-child{border:none}
+  form{background:#fff;border-radius:4px;padding:30px;box-shadow:var(--shadow)}
+  form label{display:block;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;margin:14px 0 6px}
+  form input,form textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:2px;font-family:var(--sans);font-size:.95rem;color:var(--ink);background:var(--bone)}
+  form input:focus,form textarea:focus{outline:none;border-color:var(--cedar)}
+  form .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  form button{margin-top:22px;width:100%;background:var(--forest);color:#fff;border:none;padding:15px;border-radius:2px;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;cursor:pointer;transition:.3s}
+  form button:hover{background:var(--forest-deep)}
+
+  /* FOOTER */
+  footer{background:var(--forest-deep);color:rgba(247,242,232,.6);padding:54px 0 30px;font-size:.85rem}
+  .foot-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.12)}
+  .foot-top .brand{font-family:var(--serif);font-size:1.6rem;color:#fff}
+  .foot-top .brand small{display:block;font-family:var(--sans);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cedar-soft);margin-top:4px}
+  .disclaimer{margin-top:24px;font-size:.74rem;line-height:1.7;color:rgba(247,242,232,.45);max-width:920px}
+
+  @media(max-width:900px){
+    nav ul{display:none}
+    nav ul.show{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:rgba(34,44,37,.98);padding:20px 28px;gap:18px;box-shadow:0 18px 30px -16px rgba(0,0,0,.6)}
+    nav ul.show .navcta{display:inline-block;text-align:center}
+    .menu-btn{display:block}
+    .overview-grid,.setting-grid,.inq-grid,.level{grid-template-columns:1fr;gap:30px}
+    .level:nth-child(even) .level-txt{order:0}
+    .hl-grid{grid-template-columns:repeat(2,1fr)}
+    .g-grid{grid-template-columns:repeat(2,1fr)}
+    .spec-grid{grid-template-columns:1fr}
+    .overview-img img,.level img{height:340px}
+    .scrolldown{display:none}
+    section{padding:64px 0}
+  }
+  @media(max-width:560px){
+    .hl-grid{grid-template-columns:1fr}
+    .g-grid{grid-template-columns:1fr}
+    .hero-stats .s{padding-right:18px;margin-right:18px}
+    form .two{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="brand">Deep Forest<small>Soda Creek · Evergreen</small></div>
+  <ul>
+    <li><a href="#overview">The Home</a></li>
+    <li><a href="#video">Tour</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#setting">The Setting</a></li>
+    <li><a href="#details">Details</a></li>
+    <li><a href="#inquire" class="navcta">Request a Tour</a></li>
+  </ul>
+  <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('nav ul').classList.toggle('show')">&#9776;</button>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-bg"></div>
+  <div class="scrolldown">Scroll</div>
+  <div class="hero-inner wrap">
+    <div class="overline">Furnished Mountain Home · 12-Month Lease</div>
+    <h1>Wake up to the<br>Continental Divide</h1>
+    <div class="addr">33173 Deep Forest Road · Evergreen, Colorado 80439</div>
+    <div class="hero-stats">
+      <div class="s"><div class="n">3</div><div class="l">Bedrooms</div></div>
+      <div class="s"><div class="n">3</div><div class="l">Baths</div></div>
+      <div class="s"><div class="n">2,476</div><div class="l">Finished Sq Ft</div></div>
+      <div class="s"><div class="n">10</div><div class="l">Wooded Acres</div></div>
+      <div class="s"><div class="n">1977</div><div class="l">Custom Built</div></div>
+    </div>
+    <div class="hero-foot">
+      <a href="#inquire" class="btn">Request a Private Tour</a>
+      <a href="#video" class="btn ghost">Watch the Film</a>
+      <div class="hero-rate"><b>$5,950</b>/mo<span>Furnished · Estimated market rate</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- OVERVIEW -->
+<section class="overview" id="overview">
+  <div class="wrap overview-grid">
+    <div class="reveal">
+      <div class="overline">The Home</div>
+      <h2 style="font-size:clamp(2rem,4vw,3rem);margin:14px 0 20px;color:var(--forest)">Ten private acres,<br>built for the view</h2>
+      <p class="lead">One home, no immediate street neighbors, surrounded by mature evergreens deep inside Evergreen's Soda Creek.</p>
+      <p>A custom three-level home designed around a two-story wall of south-facing windows that fills the great room with mountain light from sunrise to sunset. Vaulted wood ceilings, hardwood floors, and wood-trimmed windows carry the high-country character through every room.</p>
+      <p>It comes fully furnished and turnkey. Move in with a suitcase, hang your coat by the moss-rock fireplace, and start living the mountain life on day one. Live here full time or escape here on weekends. Both work.</p>
+    </div>
+    <div class="overview-img reveal">
+      <img src="images/09_great-room-mossrock-fireplace.jpg" alt="Great room with floor to ceiling moss-rock fireplace">
+      <div class="tag"><b>35 min</b><small>to Downtown Denver via I-70</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section class="highlights">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="overline">What sets it apart</div>
+      <h2>Eight reasons it rarely sits empty</h2>
+    </div>
+    <div class="hl-grid reveal">
+      <div class="hl"><div class="ic">&#9650;</div><h3>10 Wooded Acres</h3><p>Privacy, mature evergreens, and adjacent large lots that protect the setting.</p></div>
+      <div class="hl"><div class="ic">&#9633;</div><h3>Two-Story Window Wall</h3><p>South-facing glass framing the forest and the Divide all day long.</p></div>
+      <div class="hl"><div class="ic">&#9650;</div><h3>Moss-Rock Fireplace</h3><p>A floor-to-ceiling stone hearth anchoring the vaulted great room.</p></div>
+      <div class="hl"><div class="ic">&#9632;</div><h3>Fully Furnished</h3><p>Turnkey down to the appliances. Arrive with a suitcase and settle in.</p></div>
+      <div class="hl"><div class="ic">&#9854;</div><h3>Cedar Hot Tub</h3><p>Soak under the pines on a wraparound deck that spans two sides of the home.</p></div>
+      <div class="hl"><div class="ic">&#9651;</div><h3>Walk-Out Lower Level</h3><p>A second living area with built-ins and direct access to the back yard.</p></div>
+      <div class="hl"><div class="ic">&#9670;</div><h3>Soda Creek Trails</h3><p>Private community trails and a stocked pond for fishing and ice skating.</p></div>
+      <div class="hl"><div class="ic">&#9678;</div><h3>35 Min to Denver</h3><p>An easy I-70 run to the city, with Jefferson County R-1 schools nearby.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="video-sec" id="video">
+  <div class="wrap">
+    <div class="sec-head reveal" style="text-align:center;margin-left:auto;margin-right:auto">
+      <div class="overline">The Film</div>
+      <h2>A walk through the home</h2>
+      <p>A cinematic tour from the aerial approach to the great room, kitchen, primary suite, and the deck.</p>
+    </div>
+    <div class="video-frame reveal">
+      <video controls preload="metadata" poster="images/01_hero-aerial-rear-deck.jpg">
+        <source src="room-tour.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+    </div>
+    <p class="video-note reveal">Best viewed full screen with sound.</p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="overline">Gallery</div>
+      <h2>Every room, inside and out</h2>
+      <p>Tap any image to view it full size.</p>
+    </div>
+    <div class="g-grid" id="ggrid"></div>
+  </div>
+</section>
+
+<!-- THE HOME / LEVELS -->
+<section class="levels" id="levels">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="overline">Level by level</div>
+      <h2>Three levels, one continuous view</h2>
+    </div>
+
+    <div class="level reveal">
+      <div class="level-txt">
+        <div class="overline">Main Level</div>
+        <h3>The great room</h3>
+        <p>The heart of the home. A soaring vaulted ceiling, the moss-rock fireplace, and the two-story window wall open to the kitchen and dining, all wrapped in mountain light.</p>
+        <ul><li>Knotty-pine kitchen with copper hood, island cooktop, and breakfast bar</li><li>Dining room framed by tall picture windows</li><li>Hardwood floors and an open loft above</li></ul>
+      </div>
+      <img src="images/15_kitchen-copper-hood.jpg" alt="Knotty pine kitchen with copper hood">
+    </div>
+
+    <div class="level reveal">
+      <div class="level-txt">
+        <div class="overline">Upper Level</div>
+        <h3>The primary suite</h3>
+        <p>A vaulted retreat with its own stone fireplace and private deck access, framing the forest and the peaks beyond. Two additional bedrooms and a loft overlook the great room.</p>
+        <ul><li>Primary bedroom with fireplace and mountain views</li><li>Two further bedrooms, one with a knotty-pine feature wall</li><li>Open loft library overlooking the window wall</li></ul>
+      </div>
+      <img src="images/17_primary-suite-fireplace-deck.jpg" alt="Primary suite with stone fireplace and deck">
+    </div>
+
+    <div class="level reveal">
+      <div class="level-txt">
+        <div class="overline">Walk-Out Lower Level</div>
+        <h3>The flex space</h3>
+        <p>A second living area with built-in shelving and a sliding door straight out to the back yard. The adjoining study makes an easy home office with a forest view.</p>
+        <ul><li>Family room with walk-out access</li><li>Dedicated study / home office</li><li>Laundry, storage, and included washer and dryer</li></ul>
+      </div>
+      <img src="images/25_lower-level-family-walkout.jpg" alt="Walk-out lower level family room">
+    </div>
+
+    <div class="level reveal">
+      <div class="level-txt">
+        <div class="overline">Outdoors</div>
+        <h3>The deck and the land</h3>
+        <p>A wraparound deck spans two sides of the home with room to entertain, lounge, and soak in the cedar hot tub over the rock retaining walls and forest beyond. A detached outbuilding with a fenced enclosure works as storage, a workshop, or a kennel.</p>
+        <ul><li>Wraparound deck with cedar hot tub</li><li>Significant stonework and mature landscaping</li><li>Detached outbuilding with fenced run</li></ul>
+      </div>
+      <img src="images/31_cedar-hot-tub-deck.jpg" alt="Cedar hot tub on the wraparound deck">
+    </div>
+  </div>
+</section>
+
+<!-- SETTING + MAP -->
+<section class="setting" id="setting">
+  <div class="wrap setting-grid">
+    <div class="reveal">
+      <div class="overline">The Setting</div>
+      <h2>Soda Creek, Evergreen</h2>
+      <p>Soda Creek is one of Evergreen's most sought-after neighborhoods, known for its private community trails, a stocked pond for fishing and ice skating, and the historic ranch-land character that built this part of the Colorado foothills.</p>
+      <p>Moose and elk move through the area regularly. From the deck you hear wind and pine, nothing else. And yet downtown Denver is about 35 minutes away on I-70.</p>
+      <div class="fact-row">
+        <div class="f"><b>35 min</b><small>to Denver</small></div>
+        <div class="f"><b>Jeffco R-1</b><small>Schools</small></div>
+        <div class="f"><b>9.55 ac</b><small>Your land</small></div>
+        <div class="f"><b>Soda Creek</b><small>Community</small></div>
+      </div>
+    </div>
+    <div class="map reveal">
+      <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=33173+Deep+Forest+Rd+Evergreen+CO+80439&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- DETAILS -->
+<section class="details" id="details">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="overline">The Particulars</div>
+      <h2>Lease details and specifications</h2>
+    </div>
+    <div class="spec-grid reveal">
+      <div class="spec"><span class="k">Monthly rent</span><span class="v">$5,950 / mo <em style="font-weight:400;color:var(--ink-soft);font-style:normal">(est.)</em></span></div>
+      <div class="spec"><span class="k">Lease term</span><span class="v">12 months</span></div>
+      <div class="spec"><span class="k">Furnished</span><span class="v">Yes, turnkey</span></div>
+      <div class="spec"><span class="k">Available</span><span class="v"><span class="ph">[Available Date]</span></span></div>
+      <div class="spec"><span class="k">Bedrooms</span><span class="v">3</span></div>
+      <div class="spec"><span class="k">Bathrooms</span><span class="v">2 full, 1 half</span></div>
+      <div class="spec"><span class="k">Finished area</span><span class="v">2,476 sq ft</span></div>
+      <div class="spec"><span class="k">Above grade</span><span class="v">1,976 sq ft</span></div>
+      <div class="spec"><span class="k">Lot size</span><span class="v">9.55 acres</span></div>
+      <div class="spec"><span class="k">Year built</span><span class="v">1977 (custom)</span></div>
+      <div class="spec"><span class="k">Levels</span><span class="v">Three, with walk-out</span></div>
+      <div class="spec"><span class="k">Heating</span><span class="v">Forced air</span></div>
+      <div class="spec"><span class="k">Water / Sewer</span><span class="v">Private well / Septic</span></div>
+      <div class="spec"><span class="k">Parking</span><span class="v">Attached garage</span></div>
+      <div class="spec"><span class="k">Appliances</span><span class="v">Refrigerator, oven, dishwasher, microwave, washer, dryer</span></div>
+      <div class="spec"><span class="k">Outdoor</span><span class="v">Wraparound deck, cedar hot tub</span></div>
+      <div class="spec"><span class="k">Pets</span><span class="v"><span class="ph">[Pet Policy]</span></span></div>
+      <div class="spec"><span class="k">Deposit</span><span class="v"><span class="ph">[Deposit]</span></span></div>
+      <div class="spec"><span class="k">Utilities</span><span class="v"><span class="ph">[Utilities Policy]</span></span></div>
+      <div class="spec"><span class="k">Community</span><span class="v">Soda Creek (trails, pond)</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- INQUIRE -->
+<section class="inquire" id="inquire">
+  <div class="wrap inq-grid">
+    <div class="reveal">
+      <div class="overline">Request a Tour</div>
+      <h2>Come see it in person</h2>
+      <p class="lead">Homes like this in Soda Creek do not come available often. Send a note and we will arrange a private showing.</p>
+      <div class="contact-card">
+        <div class="row"><span>Leasing contact</span><strong class="ph">[Your Name]</strong></div>
+        <div class="row"><span>Phone</span><strong class="ph">[Phone]</strong></div>
+        <div class="row"><span>Email</span><strong class="ph">[Email]</strong></div>
+        <div class="row"><span>Property</span><strong>33173 Deep Forest Rd</strong></div>
+      </div>
+    </div>
+    <form id="inqForm" onsubmit="return sendInquiry(event)">
+      <div class="two">
+        <div><label>First name</label><input name="first" required></div>
+        <div><label>Last name</label><input name="last" required></div>
+      </div>
+      <div class="two">
+        <div><label>Email</label><input name="email" type="email" required></div>
+        <div><label>Phone</label><input name="phone" type="tel"></div>
+      </div>
+      <label>Desired move-in date</label><input name="movein" type="text" placeholder="Month / Year">
+      <label>Message</label><textarea name="message" rows="4" placeholder="Tell us a little about who would be living here and your timeline."></textarea>
+      <button type="submit">Send Inquiry</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="brand">Deep Forest Road<small>Furnished Lease · Soda Creek, Evergreen CO</small></div>
+      <div style="text-align:right">
+        <div class="ph" style="font-size:1.05rem">[Your Name]</div>
+        <div class="ph">[Phone]</div>
+        <div class="ph">[Email]</div>
+      </div>
+    </div>
+    <p class="disclaimer">
+      Rent shown ($5,950/mo) is an estimated market rate based on comparable furnished Evergreen rentals and is subject to owner confirmation. Some interior photographs are virtually staged and are intended to show the home's potential; actual furnishings may differ. Property information (3 bed, 2 full and 1 half bath, 2,476 finished sq ft, 9.55 acres, built 1977) is sourced from public MLS record IR1060628 and is deemed reliable but not guaranteed. Square footage and lot size are approximate. This listing does not constitute an offer to lease where prohibited. Equal Housing Opportunity.
+    </p>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb">
+  <button class="close" onclick="closeLb()">&times;</button>
+  <button class="prev" onclick="stepLb(-1)">&#8249;</button>
+  <img id="lbimg" src="" alt="">
+  <div class="cap" id="lbcap"></div>
+  <button class="next" onclick="stepLb(1)">&#8250;</button>
+</div>
+
+<script>
+  // Photo data
+  const PHOTOS = [
+    ["01_hero-aerial-rear-deck","Aerial view, wraparound deck and forest"],
+    ["10_great-room-window-wall","Two-story window wall"],
+    ["09_great-room-mossrock-fireplace","Moss-rock fireplace"],
+    ["08_great-room-stairs","Great room and staircase"],
+    ["11_great-room-from-loft","Great room from the loft"],
+    ["13_living-room","Living room"],
+    ["15_kitchen-copper-hood","Kitchen and copper hood"],
+    ["14_dining-room","Dining room"],
+    ["16_breakfast-nook","Breakfast nook"],
+    ["17_primary-suite-fireplace-deck","Primary suite and fireplace"],
+    ["18_bedroom-two","Bedroom"],
+    ["19_bedroom-three-pine-wall","Bedroom, knotty-pine wall"],
+    ["20_bedroom-vaulted","Vaulted bedroom"],
+    ["21_primary-bath","Primary bath"],
+    ["22_full-bath-double-vanity","Full bath"],
+    ["25_lower-level-family-walkout","Walk-out family room"],
+    ["26_office-study","Study and home office"],
+    ["12_entry-from-loft","Entry and windows from above"],
+    ["05_exterior-front-entry","Front entry and approach"],
+    ["01_hero-aerial-rear-deck","The home from above"],
+    ["28_wraparound-deck-skirental","Wraparound deck"],
+    ["29_wraparound-deck","Deck and window wall"],
+    ["30_deck-forest-view","Forest view from the deck"],
+    ["31_cedar-hot-tub-deck","Cedar hot tub"],
+    ["32_hot-tub-deck-view","Hot tub and mountain view"],
+    ["02_exterior-side-garage","Side elevation and garage"],
+    ["03_exterior-rear-walkout","Rear elevation and walk-out"],
+    ["06_driveway-stonewall","Gravel approach and stonework"],
+    ["33_grounds-kennel-views","Grounds and mountain views"],
+    ["34_outbuilding-kennel","Outbuilding and fenced run"],
+    ["36_aerial-forest-setting","Forested setting"],
+    ["37_aerial-road-meadow","Aerial, meadow and road"],
+    ["38_aerial-divide-views","Views toward the Divide"],
+    ["40_aerial-panorama","Mountain panorama"],
+    ["41_aerial-topdown-lot","Aerial, the property"],
+    ["42_lot-survey-955-acres","Lot survey, 9.55 acres"]
+  ];
+  const grid = document.getElementById('ggrid');
+  PHOTOS.forEach((p,i)=>{
+    const fig = document.createElement('figure');
+    fig.innerHTML = `<img loading="lazy" decoding="async" src="images/${p[0]}.jpg" alt="${p[1]}"><figcaption>${p[1]}</figcaption>`;
+    fig.onclick = ()=>openLb(i);
+    grid.appendChild(fig);
+  });
+
+  // Lightbox
+  let cur=0;
+  const lb=document.getElementById('lb'), lbimg=document.getElementById('lbimg'), lbcap=document.getElementById('lbcap');
+  function openLb(i){cur=i;lbimg.src=`images/${PHOTOS[i][0]}.jpg`;lbcap.textContent=PHOTOS[i][1];lb.classList.add('open')}
+  function closeLb(){lb.classList.remove('open')}
+  function stepLb(d){cur=(cur+d+PHOTOS.length)%PHOTOS.length;lbimg.src=`images/${PHOTOS[cur][0]}.jpg`;lbcap.textContent=PHOTOS[cur][1]}
+  lb.onclick=e=>{if(e.target===lb)closeLb()};
+  document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')stepLb(1);if(e.key==='ArrowLeft')stepLb(-1)});
+
+  // Nav solidify
+  const nav=document.getElementById('nav');
+  addEventListener('scroll',()=>{nav.classList.toggle('solid',scrollY>60)});
+
+  // Reveal on scroll
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // Inquiry -> mailto compose (no backend needed)
+  function sendInquiry(e){
+    e.preventDefault();
+    const f=e.target;
+    const to='[Email]'; // replace with real leasing email
+    const subj=encodeURIComponent('Tour request: 33173 Deep Forest Rd');
+    const body=encodeURIComponent(
+      `Name: ${f.first.value} ${f.last.value}\nEmail: ${f.email.value}\nPhone: ${f.phone.value}\nMove-in: ${f.movein.value}\n\n${f.message.value}`);
+    window.location.href=`mailto:${to}?subject=${subj}&body=${body}`;
+    return false;
+  }
+</script>
+</body>
+</html>
